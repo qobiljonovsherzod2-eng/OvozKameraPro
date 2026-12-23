@@ -4,7 +4,8 @@
 Turn your smartphone into a wireless USB Webcam and real-time Voice-to-Text keyboard for your Windows PC — no mobile app installation required! 🚀
 
 ✨ Key Features
-<img width="375" height="559" alt="image" src="https://github.com/user-attachments/assets/f827e9f5-7e3f-49f6-98cd-ba6ef7ebfa31" />
+<img width="1827" height="931" alt="image" src="https://github.com/user-attachments/assets/f4958b21-a8fb-470c-a1f8-e392661c9613" />
+
 
 
 • 📷 Wireless USB Webcam: Stream your phone's front or rear camera directly to Telegram, Discord, Zoom, OBS, and Chrome over local Wi-Fi.
